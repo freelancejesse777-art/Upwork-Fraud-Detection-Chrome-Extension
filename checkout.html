@@ -6,7 +6,7 @@
 <title>Checkout — Postcheck</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=2">
 <style>
   .setup-banner{
     background: rgba(196,138,61,0.14); border: 1px solid rgba(196,138,61,0.4);
@@ -25,7 +25,7 @@
   <a href="index.html" class="logo">Postcheck</a>
   <div class="navlinks">
     <a href="pricing.html" data-page="pricing.html">Pricing</a>
-    <a href="dashboard.html" data-page="dashboard.html">Dashboard</a>
+    <a href="dashboard.html" data-page="dashboard.html">Subscription</a>
   </div>
 </nav>
 
@@ -63,7 +63,7 @@
   <a href="pricing.html">Back to pricing</a>
 </footer>
 
-<script src="assets/js/app.js"></script>
+<script src="assets/js/app.js?v=2"></script>
 <script>
   const params = new URLSearchParams(window.location.search);
   const planId = POSTCHECK_PLANS[params.get('plan')] ? params.get('plan') : 'pro';
